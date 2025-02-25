@@ -29,6 +29,8 @@ from scraper import (
 from crawler import crawl_web
 from utils import OPTIONS, START_BUTTON, START_TEXT
 
+import utils.transport
+import utils.session
 load_dotenv()
 
 bot_token = os.getenv("BOT_TOKEN")

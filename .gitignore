@@ -1,6 +1,7 @@
 .idea
-.env
 .venv
 __pycache__
 *.session
 *.session-journal
+config.bat
+node_modules
